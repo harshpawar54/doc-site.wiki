@@ -7,7 +7,7 @@
 **SOP No: 1**
 
   
-**SOP Title**: Backing up the Github repository code to AWS S3**
+**SOP Title**: Backing up the Github repository code to AWS S3
 
 
 |                | **NAME**            | **TITLE** | **DATE**   |
